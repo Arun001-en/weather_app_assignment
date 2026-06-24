@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather & News Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>🌤 Weather & News Dashboard</h1>
+
+        <div class="search-box">
+          <input type="text" id="cityInput" placeholder="Enter city name" />
+          <button onclick="getWeather()">Search</button>
+        </div>
+
+        <div class="content">
+          <!-- Weather Section -->
+          <div class="weather">
+            <img id="weatherIcon" src="" alt="Weather Icon" />
+
+            <h2 id="cityName">Search a City</h2>
+
+            <h1 id="temp">--°C</h1>
+
+            <p id="condition">Weather Condition</p>
+
+            <div class="details">
+              <div class="detail-card">
+                <h3>💧 Humidity</h3>
+                <p id="humidity">--%</p>
+              </div>
+
+              <div class="detail-card">
+                <h3>🌬 Wind</h3>
+                <p id="wind">-- m/s</p>
+              </div>
+
+              <div class="detail-card">
+                <h3>🌡 Feels Like</h3>
+                <p id="feelsLike">--°C</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- News Section -->
+          <div class="news-section">
+            <h2>📰 Latest News</h2>
+            <div id="newsContainer">
+              <div class="news-card">
+                <a href="#">Sample News Title 1</a>
+                <p>Latest news description goes here...</p>
+              </div>
+
+              <div class="news-card">
+                <a href="#">Sample News Title 2</a>
+                <p>Latest news description goes here...</p>
+              </div>
+
+              <div class="news-card">
+                <a href="#">Sample News Title 3</a>
+                <p>Latest news description goes here...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
